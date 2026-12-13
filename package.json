@@ -1,0 +1,34 @@
+{
+  "name": "email-preflight-mcp",
+  "version": "1.0.0",
+  "description": "Client-side HTML email preflight linter, Gmail 102KB clip-line finder, Outlook VML button generator, dark-mode contrast analyzer, and local MCP server.",
+  "type": "module",
+  "bin": {
+    "email-preflight-mcp": "./dist/mcp-server.mjs"
+  },
+  "files": [
+    "dist/mcp-server.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "email",
+    "html-email",
+    "caniemail",
+    "outlook",
+    "vml",
+    "gmail-clipping",
+    "dark-mode"
+  ],
+  "homepage": "https://dijkstralabsact.github.io/mailpreflight/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dijkstralabsact/mailpreflight.git"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dijkstralabsact/email-preflight-mcp",
+  "title": "MailPreflight Email Linter",
+  "description": "Audit HTML emails for Outlook, Gmail 102KB clipping, dark mode, VML buttons, and MSO-safe minify.",
+  "websiteUrl": "https://dijkstralabsact.github.io/mailpreflight/",
+  "repository": {
+    "url": "https://github.com/dijkstralabsact/mailpreflight",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/dijkstralabsact/email-preflight-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
