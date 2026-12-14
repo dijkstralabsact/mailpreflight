@@ -1,4 +1,6 @@
 # MailPreflight
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dijkstralabsact-mailpreflight-e2feec49/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dijkstralabsact-mailpreflight-e2feec49)
+
 
 Client-side HTML email preflight linter, Gmail 102KB clip-line finder, Outlook VML button generator, dark-mode contrast analyzer, and local MCP server (`io.github.dijkstralabsact/email-preflight-mcp`).
 
